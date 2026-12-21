@@ -1,0 +1,10 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Banking analytics | Synthetic data</title><style>body{margin:5vw auto;padding:0 5vw;max-width:1100px;background:#f1f5f8;color:#142f42;font:17px/1.5 system-ui}b{color:#076860;letter-spacing:2px;font-size:13px}h1{font-size:clamp(32px,5vw,64px);line-height:1;margin:20px 0}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:20px;margin-top:36px}section{background:white;border-radius:16px;padding:24px;min-width:0}h2{margin:0 0 20px;font-size:22px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.8 monospace}</style><b>RESEARCH DEMO / 800 SYNTHETIC RECORDS</b><h1>Banking analytics</h1><p>Independent simulation using generated data. No real PhonePe records. Results are for teaching only.</p><main></main><script>
+const names=['Descriptive statistics','Classification','Clustering','Trees and ensembles'];
+names.forEach(async (title,i)=>{
+ const box=document.createElement('section'), h=document.createElement('h2'), pre=document.createElement('pre');
+ h.textContent='0'+(i+1)+'  '+title; pre.textContent='Loading results…'; box.append(h,pre);document.querySelector('main').append(box);
+ const path='Bharadwaj204/phonepe-banking-decision-intelligence/main/outputs/part'+(i+1)+'_results.txt';
+ try {const response=await fetch('https://raw.githubusercontent.com/'+path);if(!response.ok) throw Error();pre.textContent=await response.text()}
+ catch {const link=document.createElement('a');link.href='https://github.com/'+path.replace('/main/','/blob/main/');link.textContent='View results on GitHub';pre.replaceChildren(link)}
+});
+</script></html>
